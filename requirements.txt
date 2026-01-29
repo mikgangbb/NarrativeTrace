@@ -1,0 +1,10 @@
+pandas
+numpy
+snscrape
+sentence-transformers
+scikit-learn
+matplotlib
+seaborn
+networkx
+umap-learn
+konlpy
